@@ -5,7 +5,7 @@
 | Candidate name | Abhyuday Tomar |
 | Institution and roll identifier | VIT Bhopal · 23BCE11727 |
 | GitHub repository | https://github.com/Tech-Savant20/yubi-portfolio-audit |
-| Target commit hash | The frozen revision is supplied to the coordinator with the repository link. |
+| Target commit hash | The frozen revision is supplied to the coordinator with the repository link.(b4cfc5da61f230244c9a7265769b62da17bc3bdd) |
 
 ## 1. Problem definition
 
