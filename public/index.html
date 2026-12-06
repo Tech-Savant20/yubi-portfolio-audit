@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="Replay portfolio trades and inspect the policy decisions behind each fill.">
+  <title>Portfolio Audit · Yubi Challenge</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to audit console</a>
+  <header><strong>Portfolio Audit</strong><span>Yubi Campus Challenge / Problem 5</span></header>
+  <main id="main">
+    <section class="intro" data-enter>
+      <h1>Portfolio simulation</h1>
+      <p>Replay two years of trades across 50 client mandates.</p>
+      <form id="run">
+        <label>Scenario<select id="scenario"><option value="adversarial">Adversarial</option><option value="baseline">Baseline</option><option value="crash">Market crash</option></select></label>
+        <label>Seed<input id="seed" type="number" min="0" max="4294967295" required value="42"></label>
+        <button>Run simulation</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+    <div id="results" hidden>
+      <dl class="metrics" id="metrics"></dl>
+      <section class="audit">
+        <div class="section-head"><h2>Account audit</h2><label>Client account<select id="account"></select></label></div>
+        <div class="columns">
+          <div>
+            <h3>Account equity</h3>
+            <canvas id="chart" width="800" height="300" role="img" aria-label="Account equity"></canvas>
+            <dl class="holdings" id="holdings"></dl>
+          </div>
+          <div>
+            <div class="section-head"><h3>Decision timeline</h3><label>Show<select id="filter"><option value="reject">Rejections</option><option value="all">All events</option><option value="mark">Passive exceptions</option><option value="commit">Fills</option></select></label></div>
+            <div id="events"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
